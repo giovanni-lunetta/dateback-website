@@ -313,12 +313,12 @@ test('website open source license page matches current app production dependenci
     assert.equal(source.includes('<td>13.0.0</td>'), false, 'glob version should not be stale');
     assert.match(source, /<td>Pillow<\/td>\s*<td>12\.3\.0<\/td>/);
     assert.match(source, /<td>piexif<\/td>\s*<td>1\.1\.3<\/td>/);
-    assert.ok(fs.existsSync(path.join(root, 'licenses', 'GPL-3.0.txt')));
+    assert.ok(fs.existsSync(path.join(root, 'licenses', 'LGPL-2.1.txt')));
     assert.ok(fs.existsSync(path.join(root, 'licenses', 'GPL-2.0.txt')));
     assert.ok(fs.existsSync(path.join(root, 'licenses', 'APACHE-2.0.txt')));
     assert.ok(fs.existsSync(path.join(root, 'licenses', 'PYTHON-PSF-LICENSE.txt')));
     assert.ok(fs.existsSync(path.join(root, 'licenses', 'PILLOW-HPND-LICENSE.txt')));
-    assert.ok(source.includes('GPL-3.0.txt'));
+    assert.ok(source.includes('LGPL-2.1.txt'));
     assert.ok(source.includes('APACHE-2.0.txt'));
     assert.ok(source.includes('PYTHON-PSF-LICENSE.txt'));
     assert.ok(source.includes('PILLOW-HPND-LICENSE.txt'));

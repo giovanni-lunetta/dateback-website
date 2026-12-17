@@ -75,21 +75,21 @@
 
     <p>DateBack bundles or depends on the following open source components. Full license texts are included in the application bundle and are available below.</p>
 
-    <h2>FFmpeg (GPL-3.0+ / GPL-2.0+)</h2>
+    <h2>FFmpeg (LGPL-2.1+)</h2>
 
-    <p>DateBack ships three bundled <strong>FFmpeg</strong> binaries (one per supported platform) used to restore correct creation-date metadata on video and image files:</p>
+    <p>DateBack ships three minimal, platform-specific <strong>FFmpeg 8.1.1</strong> binaries (macOS Apple Silicon, macOS Intel, and Windows x64) built from unmodified upstream source without GPL or third-party copyleft codecs, used to restore creation-date metadata and merge video overlays:</p>
     <ul>
-      <li><strong>macOS Apple Silicon (arm64):</strong> FFmpeg 8.1.1 &mdash; <strong>GNU General Public License, version 3 or later (GPL-3.0-or-later)</strong></li>
-      <li><strong>macOS Intel (x64):</strong> FFmpeg 8.1 &mdash; <strong>GNU General Public License, version 2 or later (GPL-2.0-or-later)</strong></li>
-      <li><strong>Windows (x64):</strong> FFmpeg 8.1.1 &mdash; <strong>GNU General Public License, version 3 or later (GPL-3.0-or-later)</strong></li>
+      <li><strong>macOS Apple Silicon (arm64):</strong> FFmpeg 8.1.1 &mdash; <strong>GNU Lesser General Public License, version 2.1 or later (LGPL-2.1-or-later)</strong></li>
+      <li><strong>macOS Intel (x64):</strong> FFmpeg 8.1.1 &mdash; <strong>GNU Lesser General Public License, version 2.1 or later (LGPL-2.1-or-later)</strong></li>
+      <li><strong>Windows (x64):</strong> FFmpeg 8.1.1 &mdash; <strong>GNU Lesser General Public License, version 2.1 or later (LGPL-2.1-or-later)</strong></li>
     </ul>
 
-    <p>In accordance with the GPL, the FFmpeg source package is available at no charge, and complete corresponding source for all bundled GPL components is also provided on request by emailing <a href="mailto:support@dateback.app">support@dateback.app</a>:</p>
+    <p>In accordance with the LGPL, the complete corresponding FFmpeg 8.1.1 source package and build configuration are available at no charge (and on request by emailing <a href="mailto:support@dateback.app">support@dateback.app</a>):</p>
 
-    <a class="source-link" href="https://dateback.app/licenses/ffmpeg-source.zip">Download FFmpeg source (ZIP, ~34 MB)</a>
+    <a class="source-link" href="https://dateback.app/licenses/ffmpeg-source.zip">Download FFmpeg source (ZIP, ~11 MB)</a>
 
-    <p>The full GPL license texts are available here:</p>
-    <a class="source-link" href="https://dateback.app/licenses/GPL-3.0.txt">GPL-3.0 License Text</a>
+    <p>The full LGPL-2.1 license text (and GPL-2.0 text for PyInstaller) are available here:</p>
+    <a class="source-link" href="https://dateback.app/licenses/LGPL-2.1.txt">LGPL-2.1 License Text</a>
     <a class="source-link" href="https://dateback.app/licenses/GPL-2.0.txt">GPL-2.0 License Text</a>
 
     <h2>Electron &amp; Node.js Runtime</h2>
