@@ -52,15 +52,24 @@ For the current free-download launch, this must return `PUBLIC` and the version 
 
 ```
 dateback-website/
-├── docs/               # Repo-local notes for website development/testing
-├── index.html          # Main landing page
-├── changelog.html      # Release notes
-├── dateback.css        # Current public site styles
-├── dateback.js         # Current public site interactions
-├── netlify.toml        # Netlify config & security headers
-├── images/             # Assets and screenshots
-├── licenses/           # Third-party licenses
-└── README.md           # This file
+├── docs/                  # Repo-local notes for website development/testing
+├── images/                # Assets and screenshots
+├── licenses/              # Third-party license texts and FFmpeg source archive
+├── test/                  # Node.js content and security tests
+├── index.html             # Main landing page
+├── install.html           # Mac and Windows installation guide
+├── changelog.html         # Release notes
+├── privacy-policy.html    # Privacy policy
+├── terms-of-service.html  # Terms of service
+├── licenses.html          # Open source licenses page
+├── dateback.css           # Public site styles
+├── dateback.js            # Public site interactions
+├── netlify.toml           # Netlify config & security headers
+├── _redirects             # Domain and HTTPS redirect rules
+├── sitemap.xml            # Search engine sitemap
+├── robots.txt             # Crawler directives
+├── LICENSE                # MIT License for website source
+└── README.md              # This file
 ```
 
 ## 🔒 Security Features
@@ -76,10 +85,10 @@ See `netlify.toml` for full security header configuration.
 ## 🎨 Features
 
 - **Responsive Design** - Mobile-first, works on all devices
-- **Accessibility** - WCAG compliant, keyboard navigation
-- **Performance** - Optimized images, lazy loading
-- **SEO** - Semantic HTML, meta tags, structured data
-- **Interactive Demo** - Before/after comparison slider
+- **Accessibility** - WCAG AA contrast, keyboard navigation, focus management
+- **Performance** - Optimized WebP images, lazy loading
+- **SEO** - Semantic HTML, Open Graph and Twitter meta tags, sitemap
+- **Interactive Demo** - Before/after date comparison toggle and screenshot lightbox
 
 ## 🤝 Contributing
 

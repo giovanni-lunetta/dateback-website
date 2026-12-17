@@ -13,11 +13,15 @@
   <meta property="og:image" content="https://dateback.app/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DateBack — restore your Snapchat memories' original dates">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Install Guide | DateBack">
+  <meta name="twitter:description" content="Step-by-step guide to install DateBack on Mac or Windows. Takes about two minutes.">
+  <meta name="twitter:image" content="https://dateback.app/images/og-image.jpg">
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="dateback.css">
 </head>
 <body>
@@ -51,11 +55,12 @@
     <a href="index.html#comparison">Compare</a>
     <a href="index.html#pricing">Pricing</a>
     <a href="index.html#faq">FAQ</a>
+    <a href="mailto:support@dateback.app">Support</a>
     <a href="https://github.com/giovanni-lunetta/dateback-releases/releases/latest" class="mobile-download-btn" target="_blank" rel="noopener noreferrer">Download</a>
   </div>
 </nav>
 
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 
   <section class="page-hero">
     <div class="container">
@@ -71,7 +76,7 @@
       <div class="install-callout-card install-callout-card--narrow">
 
         <div class="install-chip-tip">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
           <span><strong>Identify your Mac chip first:</strong> Click <strong>&#63743; &rarr; About This Mac</strong>. Under Chip or Processor you&rsquo;ll see <strong>Apple M1/M2/M3/M4</strong> (Apple Silicon) or <strong>Intel Core</strong> (Intel Mac). Download the matching file in Step 1.</span>
         </div>
 
@@ -80,7 +85,7 @@
           <div class="install-step-inline">
             <div class="install-step-n">1</div>
             <div>
-              <h4>Download the right file</h4>
+              <h2>Download the right file</h2>
               <p>Open the <a href="https://github.com/giovanni-lunetta/dateback-releases/releases/latest" target="_blank" rel="noopener noreferrer">latest GitHub release</a> and download:</p>
               <ul class="install-file-list">
                 <li><code>-arm64.dmg</code> &mdash; Apple Silicon Mac (M1, M2, M3, M4)</li>
@@ -93,7 +98,7 @@
           <div class="install-step-inline">
             <div class="install-step-n">2</div>
             <div>
-              <h4>Open the installer</h4>
+              <h2>Open the installer</h2>
               <p><strong>Mac:</strong> Double-click the <code>.dmg</code> file. A window opens with the DateBack icon and a shortcut to your Applications folder. Drag DateBack onto the Applications folder and wait for the copy to complete.</p>
               <p><strong>Windows:</strong> Double-click the <code>-x64-win.exe</code> installer. It runs silently and installs DateBack to your user account &mdash; no admin rights required. A desktop shortcut is created automatically.</p>
             </div>
@@ -102,7 +107,7 @@
           <div class="install-step-inline">
             <div class="install-step-n">3</div>
             <div>
-              <h4>Clear the first-launch security prompt</h4>
+              <h2>Clear the first-launch security prompt</h2>
               <p><strong>macOS:</strong> DateBack is Apple notarized. On first launch, macOS may show a standard message that the app was downloaded from the internet. Click <strong>Open</strong> to continue.</p>
               <p>If macOS still blocks launch, right-click DateBack in Applications, choose <strong>Open</strong>, then click <strong>Open</strong> in the dialog. You only need to do this once.</p>
               <p><strong>Windows SmartScreen:</strong> Windows may show <em>&ldquo;Windows protected your PC.&rdquo;</em> Click <strong>More info</strong> &rarr; <strong>Run anyway</strong>. This is expected for new apps and disappears as the app gains download reputation.</p>
@@ -112,7 +117,7 @@
           <div class="install-step-inline">
             <div class="install-step-n">4</div>
             <div>
-              <h4>Launch DateBack</h4>
+              <h2>Launch DateBack</h2>
               <p><strong>Mac:</strong> Open from your Applications folder or Launchpad.</p>
               <p><strong>Windows:</strong> Launch from the Desktop shortcut or Start menu.</p>
               <p>The app automatically finds your downloaded Snapchat ZIP files &mdash; no additional setup required.</p>
@@ -122,7 +127,7 @@
           <div class="install-step-inline">
             <div class="install-step-n install-step-n--success">&#10003;</div>
             <div>
-              <h4>You&rsquo;re ready</h4>
+              <h2>You&rsquo;re ready</h2>
               <p>DateBack is installed. Follow the on-screen steps to select your Snapchat export ZIP and start processing your memories. Need your Snapchat data first? <a href="index.html#export-guide">See the export guide &rarr;</a></p>
             </div>
           </div>

@@ -17,10 +17,11 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="DateBack | Archive Memories the Right Way">
   <meta name="twitter:description" content="Fix Snapchat export dates and metadata. Your 2018 memories deserve to stay in 2018.">
+  <meta name="twitter:image" content="https://dateback.app/images/og-image.jpg">
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="dateback.css">
   <link rel="preload" as="image" href="images/logo.png" type="image/png">
 </head>
@@ -68,7 +69,7 @@
   </div>
 </nav>
 
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 
 <!-- ===================== HERO ===================== -->
 <section class="hero" id="top">
@@ -88,11 +89,11 @@
         <div class="hero-download-group">
           <div class="hero-platform-row">
             <a href="https://github.com/giovanni-lunetta/dateback-releases/releases/latest" class="btn-primary btn-large" id="hero-download-btn" target="_blank" rel="noopener noreferrer">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               <span id="hero-dl-label">Download for Mac</span>
             </a>
           </div>
-          <button type="button" class="other-platforms-toggle" id="other-platforms-toggle">Other platforms ↓</button>
+          <button type="button" class="other-platforms-toggle" id="other-platforms-toggle" aria-expanded="false" aria-controls="other-platforms-menu">Other platforms ↓</button>
           <div class="other-platforms-menu" id="other-platforms-menu">
             <a href="https://github.com/giovanni-lunetta/dateback-releases/releases/latest" target="_blank" rel="noopener noreferrer">Apple Silicon (M1 · M2 · M3 · M4)</a>
             <a href="https://github.com/giovanni-lunetta/dateback-releases/releases/latest" target="_blank" rel="noopener noreferrer">Intel Mac (Core i5 · i7 · i9)</a>
@@ -117,10 +118,10 @@
           <img src="images/app_processing_complete.webp" alt="DateBack processing complete screen" class="app-screenshot" loading="lazy">
           <img src="images/app_opening.webp" alt="DateBack welcome screen" class="app-screenshot" loading="lazy">
         </div>
-        <div class="app-frame-dots">
-          <span class="ss-dot active" data-idx="0"></span>
-          <span class="ss-dot" data-idx="1"></span>
-          <span class="ss-dot" data-idx="2"></span>
+        <div class="app-frame-dots" role="group" aria-label="App screenshots">
+          <button type="button" class="ss-dot active" data-idx="0" aria-label="Show main interface screenshot" aria-pressed="true"></button>
+          <button type="button" class="ss-dot" data-idx="1" aria-label="Show processing complete screenshot" aria-pressed="false"></button>
+          <button type="button" class="ss-dot" data-idx="2" aria-label="Show welcome screen screenshot" aria-pressed="false"></button>
         </div>
       </div>
     </div>
@@ -132,27 +133,22 @@
 <div class="trust-strip">
   <div class="trust-strip-inner container">
     <span>
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
       Apple Notarized
     </span>
-    <span class="strip-divider"></span>
+    <span class="strip-divider" aria-hidden="true"></span>
     <span>
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
       100% Local Processing
     </span>
-    <span class="strip-divider"></span>
+    <span class="strip-divider" aria-hidden="true"></span>
     <span>
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
       No Account Required
     </span>
-    <span class="strip-divider"></span>
+    <span class="strip-divider" aria-hidden="true"></span>
     <span>
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="1" y1="1" x2="23" y2="23"></line><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"></path><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"></path><path d="M10.71 5.05A16 16 0 0 1 22.56 9"></path><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg>
-      Local Processing
-    </span>
-    <span class="strip-divider"></span>
-    <span>
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
       Free Forever
     </span>
   </div>
@@ -167,8 +163,8 @@
     </div>
 
     <div class="proof-toggle" role="group" aria-label="Toggle date comparison view">
-      <button class="proof-btn active" data-state="without" type="button">Without DateBack</button>
-      <button class="proof-btn" data-state="with" type="button">With DateBack</button>
+      <button class="proof-btn active" data-state="without" type="button" aria-pressed="true">Without DateBack</button>
+      <button class="proof-btn" data-state="with" type="button" aria-pressed="false">With DateBack</button>
     </div>
 
     <div class="proof-stage">
@@ -259,7 +255,7 @@
             </div>
             <div class="overlay-plus">+</div>
             <div class="overlay-file transparent-bg">
-              <img src="images/overlay.png" alt="Separate overlay file with drawings" loading="lazy">
+              <img src="images/overlay.webp" alt="Separate overlay file with drawings" loading="lazy">
               <span class="overlay-filename">overlay.png</span>
             </div>
           </div>
@@ -333,7 +329,7 @@
 
       <div class="feature-card">
         <div class="feature-icon-wrap">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
         </div>
         <h3>EXIF Date Correction</h3>
         <p>Reads the hidden <code>memories_history.json</code> from your Snapchat export and injects the original capture date into each file's metadata. Your 2018 memories will actually stay in 2018 — not get buried under today's date.</p>
@@ -341,7 +337,7 @@
 
       <div class="feature-card">
         <div class="feature-icon-wrap">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
         </div>
         <h3>Cloud Mode — No Disk Space Needed</h3>
         <p>Have 50GB of memories but only 10GB free? Cloud Mode processes in batches of 500 files, pausing so you can upload and clear space before continuing. Works with iCloud, Google Drive, OneDrive, Dropbox, and Box.</p>
@@ -349,7 +345,7 @@
 
       <div class="feature-card">
         <div class="feature-icon-wrap">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
         </div>
         <h3>Smart Batching</h3>
         <p>Uploading 20,000 files to Google Photos at once crashes your browser every time. DateBack automatically organizes your memories into neat batches of 500 — making cloud uploads smooth, reliable, and crash-free.</p>
@@ -357,7 +353,7 @@
 
       <div class="feature-card">
         <div class="feature-icon-wrap">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
         </div>
         <h3>Smart Resume</h3>
         <p>Stop mid-way and restart without losing progress. DateBack tracks every processed file and picks up exactly where you left off — no duplicates, no missed memories, no starting over.</p>
@@ -416,42 +412,42 @@
 
       <div class="pricing-card">
         <span class="pricing-eyebrow">Free Forever</span>
-        <h2 class="pricing-headline">Free Download</h2>
+        <h3 class="pricing-headline">Free Download</h3>
         <div class="pricing-price">$0</div>
         <p class="pricing-sub">Save your memories before they're gone. No strings attached.</p>
         <ul class="pricing-features">
           <li>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
             Unlimited photos &amp; videos
           </li>
           <li>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
             EXIF date correction
           </li>
           <li>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
             Cloud Mode &mdash; zero disk space needed
           </li>
           <li>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
             Smart resume &mdash; never lose progress
           </li>
           <li>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
             Overlay merging
           </li>
           <li>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
             macOS 11+ &middot; Windows 10 / 11
           </li>
         </ul>
         <div class="pricing-download-group">
           <a href="https://github.com/giovanni-lunetta/dateback-releases/releases/latest" class="btn-primary btn-large" id="pricing-download-btn" target="_blank" rel="noopener noreferrer">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
             <span id="pricing-dl-label">Download for Mac</span>
           </a>
           <div class="pricing-other-wrap">
-            <button class="other-platforms-toggle" id="pricing-other-toggle" type="button">Other platforms ↓</button>
+            <button class="other-platforms-toggle" id="pricing-other-toggle" type="button" aria-expanded="false" aria-controls="pricing-other-menu">Other platforms ↓</button>
             <div class="other-platforms-menu" id="pricing-other-menu">
               <a href="https://github.com/giovanni-lunetta/dateback-releases/releases/latest" target="_blank" rel="noopener noreferrer">Apple Silicon (M1 &middot; M2 &middot; M3 &middot; M4)</a>
               <a href="https://github.com/giovanni-lunetta/dateback-releases/releases/latest" target="_blank" rel="noopener noreferrer">Intel Mac (Core i5 &middot; i7 &middot; i9)</a>
@@ -467,35 +463,36 @@
         <div class="pricing-support">
           <p>If DateBack helped you recover memories, consider supporting the project.</p>
           <a href="https://www.buymeacoffee.com/giovannilunetta" class="bmc-btn" target="_blank" rel="noopener noreferrer">
-            <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="174" height="44">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+            <span>Buy Me A Coffee</span>
           </a>
         </div>
       </div>
 
       <div class="pricing-trust">
         <div class="trust-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
           <div>
             <strong>Apple Notarized</strong>
             <p>Signed and verified by Apple. macOS Gatekeeper trusts it out of the box.</p>
           </div>
         </div>
         <div class="trust-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
           <div>
             <strong>Runs 100% Locally</strong>
             <p>No cloud processing. Your photos never leave your device.</p>
           </div>
         </div>
         <div class="trust-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
           <div>
             <strong>No Account Required</strong>
             <p>No sign-up. No tracking. No app analytics.</p>
           </div>
         </div>
         <div class="trust-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
           <div>
             <strong>Email Support</strong>
             <p>Response within 48 hours. <a href="mailto:support@dateback.app" data-action="open-contact" data-subject="Support Request">support@dateback.app</a></p>
@@ -532,10 +529,12 @@
           <div class="export-step">
             <div class="export-step-num">01</div>
             <div class="export-step-body">
-              <h4>Select your data</h4>
+              <h3>Select your data</h3>
               <p>Go to Snapchat&rsquo;s data download page and log in. <strong>Critical:</strong> make sure both <strong>&ldquo;Export your Memories&rdquo;</strong> and <strong>&ldquo;Export JSON Files&rdquo;</strong> are toggled ON. Without the JSON files, dates cannot be restored.</p>
               <div class="export-step-img">
-                <img src="images/DownloadSnapchatDataP1.webp" alt="Toggle Export your Memories and Export JSON Files" loading="lazy">
+                <button type="button" class="export-step-img-btn" aria-label="Enlarge screenshot: Toggle Export your Memories and Export JSON Files">
+                  <img src="images/DownloadSnapchatDataP1.webp" alt="Toggle Export your Memories and Export JSON Files" loading="lazy">
+                </button>
               </div>
             </div>
           </div>
@@ -543,10 +542,12 @@
           <div class="export-step">
             <div class="export-step-num">02</div>
             <div class="export-step-body">
-              <h4>Choose date range</h4>
+              <h3>Choose date range</h3>
               <p>Scroll to the date filter and select <strong>&ldquo;All Time&rdquo;</strong> to get everything. Confirm your email address and click <strong>&ldquo;Submit.&rdquo;</strong></p>
               <div class="export-step-img">
-                <img src="images/DownloadSnapchatDataP2.webp" alt="Select All Time date range" loading="lazy">
+                <button type="button" class="export-step-img-btn" aria-label="Enlarge screenshot: Select All Time date range">
+                  <img src="images/DownloadSnapchatDataP2.webp" alt="Select All Time date range" loading="lazy">
+                </button>
               </div>
             </div>
           </div>
@@ -554,10 +555,12 @@
           <div class="export-step">
             <div class="export-step-num">03</div>
             <div class="export-step-body">
-              <h4>Wait for processing</h4>
+              <h3>Wait for processing</h3>
               <p>Snapchat will show a &ldquo;Processing&rdquo; status. This can take minutes to hours depending on your library size. You can close the tab &mdash; you&rsquo;ll get an email when it&rsquo;s ready.</p>
               <div class="export-step-img">
-                <img src="images/DownloadSnapchatDataP3.webp" alt="Processing status" loading="lazy">
+                <button type="button" class="export-step-img-btn" aria-label="Enlarge screenshot: Processing status">
+                  <img src="images/DownloadSnapchatDataP3.webp" alt="Processing status" loading="lazy">
+                </button>
               </div>
             </div>
           </div>
@@ -565,10 +568,12 @@
           <div class="export-step">
             <div class="export-step-num">04</div>
             <div class="export-step-body">
-              <h4>Check your email</h4>
+              <h3>Check your email</h3>
               <p>When your data is ready, Snapchat sends an email with a download link. Open it and click the link to return to the download page.</p>
               <div class="export-step-img">
-                <img src="images/DownloadSnapchatDataP4.webp" alt="Email notification from Snapchat" loading="lazy">
+                <button type="button" class="export-step-img-btn" aria-label="Enlarge screenshot: Email notification from Snapchat">
+                  <img src="images/DownloadSnapchatDataP4.webp" alt="Email notification from Snapchat" loading="lazy">
+                </button>
               </div>
             </div>
           </div>
@@ -576,10 +581,12 @@
           <div class="export-step">
             <div class="export-step-num">05</div>
             <div class="export-step-body">
-              <h4>Access your exports</h4>
+              <h3>Access your exports</h3>
               <p>You&rsquo;ll be taken back to the website. Look for your export under <strong>&ldquo;Your exports&rdquo;</strong> and click <strong>&ldquo;See exports&rdquo;</strong> if needed.</p>
               <div class="export-step-img">
-                <img src="images/DownloadSnapchatDataP5.webp" alt="Your exports section" loading="lazy">
+                <button type="button" class="export-step-img-btn" aria-label="Enlarge screenshot: Your exports section">
+                  <img src="images/DownloadSnapchatDataP5.webp" alt="Your exports section" loading="lazy">
+                </button>
               </div>
             </div>
           </div>
@@ -587,10 +594,12 @@
           <div class="export-step">
             <div class="export-step-num">06</div>
             <div class="export-step-body">
-              <h4>Download the ZIP file(s)</h4>
+              <h3>Download the ZIP file(s)</h3>
               <p>Click the <strong>Download</strong> button next to your export. If Snapchat split your library into multiple files, download every one and keep them all in the same folder.</p>
               <div class="export-step-img">
-                <img src="images/DownloadSnapchatDataP6.webp" alt="Download button" loading="lazy">
+                <button type="button" class="export-step-img-btn" aria-label="Enlarge screenshot: Download button">
+                  <img src="images/DownloadSnapchatDataP6.webp" alt="Download button" loading="lazy">
+                </button>
               </div>
             </div>
           </div>
@@ -598,10 +607,12 @@
           <div class="export-step">
             <div class="export-step-num">07</div>
             <div class="export-step-body">
-              <h4>Locate the files &mdash; don&rsquo;t unzip</h4>
+              <h3>Locate the files &mdash; don&rsquo;t unzip</h3>
               <p>Open your Downloads folder. You&rsquo;ll see files named <strong>mydata~[timestamp].zip</strong>, <strong>mydata~[timestamp]-1.zip</strong>, etc. Do <strong>not</strong> unzip them. Keep them all in the same folder. DateBack detects and handles them automatically.</p>
               <div class="export-step-img">
-                <img src="images/DownloadSnapchatDataP7.webp" alt="ZIP files in Downloads folder" loading="lazy">
+                <button type="button" class="export-step-img-btn" aria-label="Enlarge screenshot: ZIP files in Downloads folder">
+                  <img src="images/DownloadSnapchatDataP7.webp" alt="ZIP files in Downloads folder" loading="lazy">
+                </button>
               </div>
             </div>
           </div>
@@ -621,35 +632,35 @@
     </div>
     <div class="install-callout-card">
       <div class="install-chip-tip">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
         <span><strong>Mac users:</strong> Click <strong>&#63743; &rarr; About This Mac</strong>. Look for &ldquo;Apple M1/M2/M3/M4&rdquo; (Apple Silicon) or &ldquo;Intel Core&rdquo; (Intel Mac) to choose the right download.</span>
       </div>
       <div class="install-steps-inline">
         <div class="install-step-inline">
           <div class="install-step-n">1</div>
           <div>
-            <h4>Download the right file</h4>
+            <h3>Download the right file</h3>
             <p>From the GitHub release page, download <code>-arm64.dmg</code> for Apple Silicon, <code>-x64.dmg</code> for Intel Mac, or <code>-x64-win.exe</code> for Windows 10/11.</p>
           </div>
         </div>
         <div class="install-step-inline">
           <div class="install-step-n">2</div>
           <div>
-            <h4>Open the installer</h4>
+            <h3>Open the installer</h3>
             <p><strong>Mac:</strong> Double-click the <code>.dmg</code> and drag DateBack to your Applications folder.<br><strong>Windows:</strong> Double-click the <code>.exe</code> &mdash; it installs silently with no admin rights needed.</p>
           </div>
         </div>
         <div class="install-step-inline">
           <div class="install-step-n">3</div>
           <div>
-            <h4>Clear the security prompt</h4>
+            <h3>Clear the security prompt</h3>
             <p><strong>macOS Gatekeeper:</strong> Right-click DateBack in Applications &rarr; <strong>Open</strong> &rarr; click <strong>Open</strong>. Only needed once.<br><strong>Windows SmartScreen:</strong> Click <strong>More info</strong> &rarr; <strong>Run anyway</strong>. Expected for new apps.</p>
           </div>
         </div>
         <div class="install-step-inline">
           <div class="install-step-n">4</div>
           <div>
-            <h4>Open DateBack</h4>
+            <h3>Open DateBack</h3>
             <p>Launch from Applications (Mac) or the Start menu (Windows). The app automatically finds your Snapchat ZIP files &mdash; no setup required.</p>
           </div>
         </div>
@@ -738,7 +749,7 @@
 
       <details class="faq-item">
         <summary>Open Output Folder doesn&rsquo;t open anything</summary>
-        <p>For security, DateBack only opens folders that were approved during the current session. If you restart the app or change your selected folder, the previous path is no longer active. Re-run processing with the same folder selected, or navigate to it manually in Finder. In Cloud Mode this button opens your cloud destination folder, not the local output folder.</p>
+        <p>For security, DateBack only opens folders that were approved during the current session. If you restart the app or change your selected folder, the previous path is no longer active. Re-run processing with the same folder selected, or navigate to it manually in Finder or File Explorer. In Cloud Mode this button opens your cloud destination folder, not the local output folder.</p>
       </details>
 
       <details class="faq-item">
@@ -787,7 +798,7 @@
 <div id="contactModal" class="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-title">
   <div class="contact-modal-content">
     <button type="button" class="contact-modal-close" data-action="close-contact" aria-label="Close">
-      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
     </button>
     <h2 id="contact-title">Get in touch</h2>
     <p class="contact-modal-sub">Have a question or need support? We respond within 48 hours.</p>
@@ -796,19 +807,19 @@
       <p class="netlify-honeypot"><label>Do not fill this in: <input name="bot-field"></label></p>
       <div class="form-group">
         <label for="contact-name">Name</label>
-        <input type="text" id="contact-name" name="name" required placeholder="Your name">
+        <input type="text" id="contact-name" name="name" required autocomplete="name" maxlength="100" placeholder="Your name">
       </div>
       <div class="form-group">
         <label for="contact-email">Email</label>
-        <input type="email" id="contact-email" name="email" required placeholder="you@email.com">
+        <input type="email" id="contact-email" name="email" required autocomplete="email" maxlength="254" placeholder="you@email.com">
       </div>
       <div class="form-group">
         <label for="contact-subject">Subject</label>
-        <input type="text" id="contact-subject" name="subject" placeholder="Support Request">
+        <input type="text" id="contact-subject" name="subject" maxlength="150" placeholder="Support Request">
       </div>
       <div class="form-group">
         <label for="contact-message">Message</label>
-        <textarea id="contact-message" name="message" required placeholder="Describe your issue or question..."></textarea>
+        <textarea id="contact-message" name="message" required maxlength="4000" placeholder="Describe your issue or question..."></textarea>
       </div>
       <button type="submit" class="form-submit" id="contactSubmit">Send Message</button>
       <div class="form-message form-success" id="contactSuccess">Message sent! We&rsquo;ll get back to you within 48 hours.</div>
